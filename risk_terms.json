@@ -1,0 +1,23 @@
+{
+  "Environmental": [
+    "emissions",
+    "pollution",
+    "waste",
+    "illegal dumping",
+    "deforestation"
+  ],
+  "Social": [
+    "labor violation",
+    "discrimination",
+    "harassment",
+    "child labor",
+    "strike"
+  ],
+  "Governance": [
+    "fraud",
+    "non-compliant",
+    "lawsuit",
+    "fine",
+    "corruption"
+  ]
+}
